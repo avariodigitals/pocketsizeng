@@ -1,0 +1,5 @@
+{"timestamp":"00:03:48.884","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/ralphmore/Documents/GitHub/pocketsizeng/my-app/src/app'"}
+{"timestamp":"00:03:48.886","source":"Server","level":"ERROR","message":"⨯ \"unhandledRejection:\" Error: ENOENT: no such file or directory, scandir '/Users/ralphmore/Documents/GitHub/pocketsizeng/my-app/src/app'"}
+{"timestamp":"00:03:48.892","source":"Server","level":"ERROR","message":"⨯ \"unhandledRejection: \" Error: ENOENT: no such file or directory, scandir '/Users/ralphmore/Documents/GitHub/pocketsizeng/my-app/src/app'"}
+{"timestamp":"00:05:52.023","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/ralphmore/Documents/GitHub/pocketsizeng/my-app/src/app'"}
+{"timestamp":"00:05:52.024","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/ralphmore/Documents/GitHub/pocketsizeng/my-app/src/app'"}
